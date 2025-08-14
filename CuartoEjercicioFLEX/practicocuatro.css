@@ -1,0 +1,60 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el formulario principal de contacto */
+.form-contacto {
+  background-color: rgb(164, 255, 255); /* Se establece color de fondo azul claro */
+  max-width: 400px; /* Se configura ancho máximo de 400px */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+  padding: 20px; /* Se agrega padding interno de 20px en todos los lados */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  border-radius: 10px; /* Se agregan esquinas redondeadas */
+  gap: 15px; /* Se agrega separación de 15px entre elementos hijos */
+}
+
+/* Se estiliza el título del formulario */
+.form-contacto__titulo {
+  font-size: 20px; /* Se establece tamaño de fuente de 20px */
+  color: blueviolet; /* Se aplica color violeta azulado */
+  text-align: center;
+
+}
+
+/* Se configura cada grupo de campos del formulario */
+.form-contacto__grupo {
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  gap: 5px; /* Se agrega separación de 5px entre label e input */
+}
+
+/* Se estilizan las etiquetas de los campos */
+.form-contacto__label {
+  font-weight: bold; /* Se aplica peso de fuente en negrita */
+}
+
+/* Se configuran los campos de entrada */
+.form-contacto__input {
+  padding: 8px; /* Se agrega padding interno de 8px */
+  border-radius: 5px; /* Se establecen esquinas redondeadas suaves */
+  border: 1px solid #ccc; /* Se agrega borde gris claro de 1px */
+}
+
+/* Se diseña el botón de envío */
+.form-contacto__boton {
+  background-color: blueviolet; /* Se establece color de fondo violeta azulado */
+  color: white; /* Se configura color de texto blanco */
+  padding: 10px; /* Se agrega padding interno de 10px */
+  border: none; /* Se remueve el borde por defecto */
+  border-radius: 5px; /* Se añaden esquinas redondeadas */
+  cursor: pointer; /* Se cambia el cursor a pointer al pasar sobre el botón */
+}
+
+/* Se implementa el estado hover del botón */
+.form-contacto__boton:hover {
+  background-color: indigo; /* Se cambia a color índigo más oscuro al pasar el mouse */
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Encabezado con ícono y texto (BEM)</title>
+  <link rel="stylesheet" href="practicocinco.css"/>
+</head>
+<body>
+  <!-- Se crea el contenedor principal del layout -->
+  <div class="layout">
+    <!-- Se inicia el bloque section-header con modificador justified -->
+    <header class="section-header section-header--justified">
+      <!-- Se agrega el ícono del encabezado con imagen externa -->
+      <img class="section-header__icon" src="https://cdn-icons-png.flaticon.com/512/709/709496.png" alt="Ícono de recetas">
+      <!-- Se establece el título principal del encabezado -->
+      <h2 class="section-header__title">Recetas</h2>
+    </header>
+
+    <!-- Se crea la sección principal del artículo con contenido de ejemplo -->
+    <section class="article">
+      <!-- Se inicia la navegación del sitio -->
+      <nav class="site-nav">
+        <!-- Se crea la lista de navegación -->
+        <ul class="site-nav__list">
+          <!-- Se agregan los elementos de navegación con enlaces -->
+          <li class="site-nav__item"><a class="site-nav__link" href="#">Inicio</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="#">Acerca de</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="#">Contacto</a></li>
+        </ul>
+      </nav>
+
+      <!-- Se establece el título principal del artículo -->
+      <h1 class="article__title">Receta para tu tarta de fresas</h1>
+      <!-- Se agrega el párrafo descriptivo del artículo -->
+      <p class="article__text">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae quo commodi
+        voluptatem, quidem nam qui sint animi vero consequuntur.
+      </p>
+      <!-- Se incluye la imagen del artículo con fuente local -->
+      <img class="article__image" src="recursos/descarga(1).gif" alt="Tarta de fresas">
+    </section>
+  </div>
+</body>
+</html>

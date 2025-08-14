@@ -1,0 +1,46 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el bloque principal de tareas */
+.tasks {
+  width: min(300px, 90vw); /* Se establece ancho responsivo con máximo de 300px o 90% del viewport */
+  min-height: 40vh; /* Se configura altura mínima del 40% del viewport */
+  background-color: aqua; /* Se aplica color de fondo aqua/cian */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+  border-radius: 20px; /* Se agregan esquinas redondeadas pronunciadas */
+  padding: 16px; /* Se establece padding interno de 16px */
+  gap: 20px; /* Se agrega espacio de 20px entre título y lista */
+  align-items: center; /* Se centra título y lista horizontalmente */
+}
+
+/* Se configura la lista de tareas */
+.tasks__list {
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  gap: 15px; /* Se agrega separación de 15px entre elementos de la lista */
+}
+
+/* Se estiliza cada elemento individual de tarea */
+.tasks__item {
+  display: flex; /* Se activa flexbox */
+  align-items: center; /* Se alinea verticalmente al centro */
+  gap: 8px; /* Se agrega separación de 8px entre checkbox y label */
+}
+
+/* Se configura el checkbox de cada tarea */
+.tasks__checkbox {
+  inline-size: 16px; /* Se establece ancho de 16px usando propiedades lógicas */
+  block-size: 16px; /* Se configura altura de 16px usando propiedades lógicas */
+  cursor: pointer; /* Se cambia el cursor a pointer al pasar sobre el checkbox */
+}
+
+/* Se estiliza la etiqueta de cada tarea */
+.tasks__label {
+  cursor: pointer; /* Se cambia el cursor a pointer para mejorar la usabilidad */
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="practicoseis.css">
+</head>
+<body>
+    <!-- Se crea la sección principal para la lista de tareas -->
+    <section class="tasks">
+    <!-- Se agrega el título de la lista de tareas -->
+    <h2 class="tasks__title">Lista de Tareas</h2>
+
+    <!-- Se inicia la lista desordenada para las tareas -->
+    <ul class="tasks__list">
+      <!-- Se crea el primer elemento de tarea -->
+      <li class="tasks__item">
+        <!-- Se agrega checkbox con id único para asociar con label -->
+        <input id="t1" class="tasks__checkbox" type="checkbox"/>
+        <!-- Se establece label asociado al checkbox mediante atributo for -->
+        <label class="tasks__label" for="t1">Realizar la compra</label>
+      </li>
+      <!-- Se crea el segundo elemento de tarea -->
+      <li class="tasks__item">
+        <!-- Se agrega checkbox con id único t2 -->
+        <input id="t2" class="tasks__checkbox" type="checkbox"/>
+        <!-- Se establece label para la segunda tarea -->
+        <label class="tasks__label" for="t2">Pagar las facturas</label>
+      </li>
+      <!-- Se crea el tercer elemento de tarea -->
+      <li class="tasks__item">
+        <!-- Se agrega checkbox con id único t3 -->
+        <input id="t3" class="tasks__checkbox" type="checkbox"/>
+        <!-- Se establece label para la tercera tarea -->
+        <label class="tasks__label" for="t3">Llamar al fontanero</label>
+      </li>
+      <!-- Se crea el cuarto elemento de tarea -->
+      <li class="tasks__item">
+        <!-- Se agrega checkbox con id único t4 -->
+        <input id="t4" class="tasks__checkbox" type="checkbox"/>
+        <!-- Se establece label para la cuarta tarea -->
+        <label class="tasks__label" for="t4">Comprar comida</label>
+      </li>
+      <!-- Se crea el quinto elemento de tarea -->
+      <li class="tasks__item">
+        <!-- Se agrega checkbox con id único t5 -->
+        <input id="t5" class="tasks__checkbox" type="checkbox"/>
+        <!-- Se establece label para la quinta tarea -->
+        <label class="tasks__label" for="t5">Comprar leche</label>
+      </li>
+      
+    </ul>
+  </section>
+</body>
+</html>

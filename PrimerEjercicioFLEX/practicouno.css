@@ -1,0 +1,47 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define la barra de navegación principal */
+.navbar {
+  background-color: rgb(151, 192, 192); /* Se establece color de fondo verde azulado */
+  width: 90vw; /* Se configura ancho del 90% del viewport */
+  height: 8vh; /* Se establece altura del 8% del viewport */
+  margin: 20px auto 0; /* Se centra horizontalmente con margen superior de 20px */
+  border-radius: 5px; /* Se agregan esquinas redondeadas suaves */
+  display: flex; /* Se activa flexbox */
+  align-items: center; /* Se alinea verticalmente al centro */
+}
+
+/* Se configura la lista de navegación */
+.navbar__list {
+  display: flex; /* Se activa flexbox */
+  justify-content: flex-end; /* Se alinea el contenido hacia la derecha */
+  gap: 15px; /* Se agrega separación de 15px entre elementos */
+  width: 100%; /* Se establece ancho completo del contenedor padre */
+  list-style: none; /* Se remueve el estilo de lista por defecto */
+  padding-right: 10px; /* Se agrega padding derecho de 10px */
+}
+
+/* Se estilizan los elementos individuales de navegación */
+.navbar__item {
+  border: 1px solid black; /* Se agrega borde negro de 1px */
+  border-radius: 5px; /* Se establecen esquinas redondeadas */
+  padding: 5px 10px; /* Se aplica padding de 5px vertical y 10px horizontal */
+  background-color: rgb(95, 216, 216); /* Se establece color de fondo turquesa */
+}
+
+/* Se implementa el estado hover de los elementos */
+.navbar__item:hover{
+    background-color: azure; /* Se cambia a color azul muy claro al pasar el mouse */
+}
+
+/* Se configuran los enlaces de navegación */
+.navbar__link {
+  text-decoration: none; /* Se remueve la decoración de texto por defecto */
+  color: black; /* Se establece color de texto negro */
+  font-size: 12px; /* Se configura tamaño de fuente de 12px */
+}

@@ -1,0 +1,58 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define la tarjeta principal del producto */
+.producto-card {
+  width: 300px; /* Se establece ancho fijo de 300px */
+  background-color: rgb(255, 187, 244); /* Se aplica color de fondo rosa claro */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+  border-radius: 5px; /* Se agregan esquinas redondeadas suaves */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  align-items: center; /* Se centra todo el contenido horizontalmente */
+  padding: 10px; /* Se agrega padding interno de 10px */
+  gap: 10px; /* Se establece separación de 10px entre elementos hijos */
+}
+
+/* Se estiliza la imagen del producto */
+.producto-card__imagen {
+  max-width: 90%; /* Se establece ancho máximo del 90% del contenedor */
+  border-radius: 10px; /* Se agregan esquinas redondeadas a la imagen */
+}
+
+/* Se configura el contenedor del contenido descriptivo */
+.producto-card__contenido {
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  align-items: center; /* Se centra el contenido horizontalmente */
+  gap: 5px; /* Se agrega separación de 5px entre elementos internos */
+}
+
+/* Se estiliza el título del producto */
+.producto-card__titulo {
+  font-size: 20px; /* Se establece tamaño de fuente de 20px */
+}
+
+/* Se configura el precio del producto */
+.producto-card__precio {
+  font-weight: bold; /* Se aplica peso de fuente en negrita */
+}
+
+/* Se diseña el botón de compra */
+.producto-card__boton {
+  text-decoration: none; /* Se remueve la decoración de texto por defecto */
+  background-color: bisque; /* Se establece color de fondo beige */
+  padding: 10px 15px; /* Se agrega padding de 10px vertical y 15px horizontal */
+  border-radius: 10px; /* Se añaden esquinas redondeadas */
+  margin-top: 10px; /* Se agrega margen superior de 10px */
+}
+
+/* Se implementa el estado hover del botón */
+.producto-card__boton:hover{
+    background-color: rgb(255, 230, 253); /* Se cambia a color rosa muy claro al pasar el mouse */
+    color: blueviolet; /* Se establece color de texto violeta azulado */
+}

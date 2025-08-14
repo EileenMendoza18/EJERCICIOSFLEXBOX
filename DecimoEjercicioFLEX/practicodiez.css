@@ -1,0 +1,57 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el bloque principal sidebar */
+.sidebar {
+  width: 15vw; /* Se establece ancho responsivo del 15% del viewport */
+  height: 90vh; /* Se configura altura del 90% del viewport */
+  background-color: rgb(197, 255, 255); /* Se aplica color de fondo azul claro */
+  margin: 10px 0 0 10px; /* Se agregan márgenes específicos (superior e izquierdo) */
+  border-radius: 10px; /* Se añaden esquinas redondeadas */
+  padding: 10px; /* Se establece padding interno */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se configura dirección vertical */
+  gap: 20px; /* Se agrega separación de 20px entre elementos hijos */
+}
+
+/* Se estiliza el título del sidebar */
+.sidebar__title {
+  text-align: center; /* Se centra el texto horizontalmente */
+}
+
+/* Se configura la lista de navegación */
+.sidebar__list {
+  list-style: none; /* Se remueve el estilo de lista por defecto */
+  display: flex; /* Se aplica flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  /* Justificado vertical ocupando todo el alto */
+  gap: 10px; /* Se agrega separación visual de 10px entre ítems */
+  text-align: center; /* Se centra el texto de todos los elementos */
+}
+
+/* Se diseñan los enlaces de navegación */
+.sidebar__link {
+  flex: 1; /* Se hace que cada enlace ocupe el espacio disponible */
+  display: flex; /* Se aplica flexbox al enlace */
+  justify-content: center; /* Se centra horizontalmente el texto */
+  text-decoration: none; /* Se remueve la decoración de texto por defecto */
+  color: cadetblue; /* Se establece color del texto */
+  background-color: beige; /* Se aplica fondo beige */
+  padding: 12px 14px; /* Se agrega padding interno */
+  border-radius: 10px; /* Se añaden esquinas redondeadas */
+}
+
+/* Se implementan los estados interactivos hover y focus */
+.sidebar__link:hover,
+.sidebar__link:focus-visible {
+  background-color: aliceblue; /* Se cambia el color de fondo al interactuar */
+}
+
+/* Se crea modificador: ítem de búsqueda con estilo especial */
+.sidebar__item--search .sidebar__link {
+  background-color: azure; /* Se aplica un color de fondo diferente para búsqueda */
+}

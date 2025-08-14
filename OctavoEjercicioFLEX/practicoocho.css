@@ -1,0 +1,54 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el contenedor principal del layout */
+.layout {
+  width: 70vw; /* Se establece ancho responsivo del 70% del viewport */
+  height: 90vh; /* Se configura altura del 90% del viewport */
+  background-color: aqua; /* Se aplica color de fondo aqua/cian */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+  margin: 20px auto 0; /* Se centra horizontalmente con margen superior de 20px */
+}
+
+/* Se estiliza la barra de navegación */
+.layout__nav {
+  width: 100%; /* Se establece ancho completo del contenedor padre */
+  height: 10%; /* Se configura altura del 10% del contenedor padre */
+  background-color: aliceblue; /* Se aplica color de fondo azul muy claro */
+}
+
+/* Se define el footer principal */
+.footer {
+  display: flex; /* Se activa flexbox */
+  align-items: center; /* Se alinea verticalmente al centro */
+  width: 100%; /* Se establece ancho completo del contenedor padre */
+  height: 10%; /* Se configura altura del 10% del contenedor padre */
+  background-color: aliceblue; /* Se aplica el mismo color de fondo que la nav */
+  margin-top: auto; /* Se empuja el footer hacia abajo automáticamente */
+  font-size: 12px; /* Se establece tamaño de fuente pequeño */
+}
+
+/* Se configuran las columnas del footer */
+.footer__col {
+  flex: 1; /* Se hace que todas las columnas ocupen el mismo ancho disponible */
+  text-align: center; /* Se centra el texto horizontalmente */
+}
+
+/* Se agregan bordes separadores entre columnas */
+.footer__col--logo,
+.footer__col--social {
+  border-right: 1px solid black; /* Se añade borde derecho negro de 1px a las dos primeras columnas */
+}
+
+/* Se estiliza la imagen del footer */
+.footer__img {
+  width: 2vw; /* Se establece ancho responsivo del 2% del viewport */
+  height: 4vh; /* Se configura altura del 4% del viewport */
+  border-radius: 50%; /* Se crea forma circular con border-radius completo */
+  object-fit: cover; /* Se ajusta la imagen para cubrir el área sin distorsión */
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="practicocuatro.css">
+</head>
+<body>
+    <!-- Se crea el formulario principal de contacto -->
+    <form class="form-contacto">
+      <!-- Se agrega el título principal del formulario -->
+      <h1 class="form-contacto__titulo">Información Personal</h1>
+      <!-- Se crea el primer grupo para el campo nombre -->
+      <div class="form-contacto__grupo">
+        <!-- Se establece la etiqueta para el campo nombre -->
+        <label for="nombre" class="form-contacto__label">Nombre:</label>
+        <!-- Se agrega el input de texto para nombre con validación requerida -->
+        <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" class="form-contacto__input" required>
+      </div>
+
+      <!-- Se crea el segundo grupo para el campo email -->
+      <div class="form-contacto__grupo">
+        <!-- Se establece la etiqueta para el campo email -->
+        <label for="email" class="form-contacto__label">Email:</label>
+        <!-- Se agrega el input de email con validación de formato y requerida -->
+        <input type="email" id="email" name="email" placeholder="Ingrese su correo electrónico" class="form-contacto__input" required>
+      </div>
+
+      <!-- Se crea el tercer grupo para el campo edad -->
+      <div class="form-contacto__grupo">
+        <!-- Se establece la etiqueta para el campo edad -->
+        <label for="number" class="form-contacto__label">Edad:</label>
+        <!-- Se agrega el input numérico para edad con validación requerida -->
+        <input type="number" id="number" name="number" placeholder="Ingrese su edad" class="form-contacto__input" required>
+      </div>
+      <!-- Se incluye el botón de envío del formulario -->
+      <button type="submit" class="form-contacto__boton">Enviar</button>
+    </form>
+</body>
+</html>

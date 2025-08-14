@@ -1,0 +1,35 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se configura el estilo base del cuerpo del documento */
+body {
+  text-align: center; /* Se centra todo el texto horizontalmente */
+  font-family: sans-serif; /* Se establece familia de fuentes sans-serif */
+}
+
+/* Se define el contenedor principal de la galería */
+.galeria {
+  background-color: blanchedalmond; /* Se establece color de fondo beige claro */
+  width: 70vw; /* Se configura ancho del 70% del viewport */
+  min-height: 90vh; /* Se establece altura mínima del 90% del viewport */
+  display: flex; /* Se activa flexbox */
+  flex-wrap: wrap; /* Se permite que las imágenes se envuelvan a nueva línea */
+  justify-content: center; /* Se centra el contenido horizontalmente */
+  gap: 10px; /* Se agrega separación de 10px entre imágenes */
+  margin: 20px auto 50px; /* Se centra con márgenes específicos (20px superior, 50px inferior) */
+  border-radius: 20px; /* Se agregan esquinas redondeadas pronunciadas */
+  padding: 10px; /* Se establece padding interno de 10px */
+  align-content: flex-start; /* Se alinea el contenido al inicio verticalmente */
+}
+
+/* Se estilizan todas las imágenes de la galería */
+.galeria__imagen {
+  max-width: 200px; /* Se establece ancho máximo de 200px */
+  width: 100%; /* Se configura ancho del 100% dentro del max-width */
+  height: auto; /* Se mantiene proporción automática de altura */
+  border-radius: 10px; /* Se agregan esquinas redondeadas a las imágenes */
+}

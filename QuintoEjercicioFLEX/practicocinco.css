@@ -1,0 +1,85 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el contenedor general del layout */
+.layout {
+  background-color: aqua; /* Se establece color de fondo aqua/cian */
+  width: 90%; /* Se configura ancho del 90% del contenedor padre */
+  max-width: 720px; /* Se establece ancho máximo de 720px */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+  border-radius: 20px; /* Se agregan esquinas redondeadas pronunciadas */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se establece dirección vertical */
+}
+
+/* Se configura el bloque principal section-header */
+.section-header {
+  display: flex; /* Se activa flexbox */
+  align-items: center; /* Se alinea verticalmente al centro */
+  padding: 12px 16px; /* Se establece padding de 12px vertical y 16px horizontal */
+  background-color: #f5f5f5; /* Se aplica color de fondo gris muy claro */
+  border-radius: 20px 20px 0 0; /* Se agregan esquinas redondeadas solo superiores */
+  gap: 10px; /* Se agrega separación de 10px entre elementos hijos */
+}
+
+/* Se estiliza el ícono del encabezado */
+.section-header__icon {
+  width: 32px; /* Se establece ancho fijo de 32px */
+  height: 32px; /* Se configura altura fija de 32px */
+  object-fit: contain; /* Se ajusta la imagen manteniendo proporciones */
+}
+
+/* Se define el estilo del título del encabezado */
+.section-header__title {
+  font-size: 20px; /* Se establece tamaño de fuente de 20px */
+  color: #333; /* Se aplica color de texto gris oscuro */
+}
+
+/* Se configura el bloque de navegación del sitio */
+.site-nav {
+  margin-top: 16px; /* Se agrega margen superior de 16px */
+}
+
+/* Se estiliza la lista de navegación */
+.site-nav__list {
+  display: flex; /* Se activa flexbox */
+  gap: 14px; /* Se establece separación de 14px entre elementos */
+  list-style: none; /* Se remueve el estilo de lista por defecto */
+}
+
+/* Se configuran los enlaces de navegación */
+.site-nav__link {
+  text-decoration: none; /* Se remueve la decoración de texto por defecto */
+  color: #000; /* Se establece color de texto negro */
+}
+
+/* Se define el bloque principal del artículo */
+.article {
+  width: 90%; /* Se establece ancho del 90% del contenedor padre */
+  margin: 18px auto 24px; /* Se centra con márgenes específicos (18px superior, 24px inferior) */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se configura dirección vertical */
+  gap: 18px; /* Se agrega separación de 18px entre elementos hijos */
+}
+
+/* Se configura el texto del artículo */
+.article__text {
+  line-height: 1.5; /* Se establece altura de línea de 1.5 para mejor legibilidad */
+}
+
+/* Se define la imagen del artículo */
+.article__image {
+  width: 60%; /* Se establece ancho del 60% del contenedor padre */
+  max-width: 420px; /* Se configura ancho máximo de 420px */
+  margin: 0 auto; /* Se centra horizontalmente */
+}
+
+/* Se implementan ajustes responsivos para pantallas pequeñas */
+@media (max-width: 480px) {
+  .section-header__title { font-size: 18px; } /* Se reduce el tamaño del título del encabezado */
+  .article__image { width: 80%; } /* Se aumenta el ancho de la imagen en móviles */
+}

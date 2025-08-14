@@ -1,0 +1,76 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el contenedor principal de precios */
+.pricing {
+  background-color: cadetblue; /* Se establece color de fondo azul verdoso */
+  width: 90vw; /* Se configura ancho responsivo del 90% del viewport */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+}
+
+/* Se estiliza el título principal de precios */
+.pricing__title {
+  text-align: center; /* Se centra el texto horizontalmente */
+  padding: 20px 0; /* Se agrega padding vertical de 20px */
+  color: white; /* Se establece color de texto blanco */
+}
+
+/* Se configura el contenedor de las tarjetas de precios */
+.pricing__cards {
+  display: flex; /* Se activa flexbox */
+  justify-content: center; /* Se centra el contenido horizontalmente */
+  gap: 20px; /* Se agrega separación de 20px entre tarjetas */
+  flex-wrap: wrap; /* Se permite que las tarjetas se adapten en pantallas pequeñas */
+  padding: 20px; /* Se establece padding de 20px en todos los lados */
+}
+
+/* Se define el estilo base para cada tarjeta de precios */
+.pricing-card {
+  background: white; /* Se establece fondo blanco */
+  border-radius: 10px; /* Se agregan esquinas redondeadas */
+  padding: 20px; /* Se configura padding interno de 20px */
+  text-align: center; /* Se centra todo el texto de la tarjeta */
+}
+
+/* Se estiliza el título de cada tarjeta */
+.pricing-card__title {
+  margin-bottom: 10px; /* Se agrega margen inferior de 10px */
+  color: #333; /* Se establece color de texto gris oscuro */
+}
+
+/* Se diseña el precio de cada plan */
+.pricing-card__price {
+  font-size: 1.5em; /* Se aumenta el tamaño de fuente a 1.5 veces el tamaño base */
+  font-weight: bold; /* Se aplica peso de fuente en negrita */
+  color: #007BFF; /* Se establece color azul característico */
+}
+
+/* Se configura la lista de características */
+.pricing-card__features {
+  list-style: none; /* Se remueve el estilo de lista por defecto */
+  margin: 15px 0; /* Se agrega margen vertical de 15px */
+}
+
+/* Se estilizan los elementos individuales de la lista */
+.pricing-card__features li {
+  margin: 5px 10px; /* Se agrega margen de 5px vertical y 10px horizontal */
+}
+
+/* Se diseña el botón de compra */
+.pricing-card__btn {
+  background: #007BFF; /* Se establece fondo azul */
+  color: white; /* Se configura texto blanco */
+  border: none; /* Se remueve el borde por defecto */
+  padding: 10px 20px; /* Se agrega padding interno */
+  border-radius: 5px; /* Se añaden esquinas redondeadas */
+  cursor: pointer; /* Se cambia el cursor al pasar sobre el botón */
+}
+
+/* Se implementa el estado hover del botón */
+.pricing-card__btn:hover {
+  background: #0056b3; /* Se cambia a un azul más oscuro al pasar el mouse */
+}

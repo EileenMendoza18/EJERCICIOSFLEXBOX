@@ -1,0 +1,50 @@
+/* Se establece el reset global para todos los elementos */
+* {
+  box-sizing: border-box; /* Se aplica border-box para incluir padding y border en el ancho total */
+  margin: 0; /* Se remueve el margen por defecto */
+  padding: 0; /* Se remueve el padding por defecto */
+}
+
+/* Se define el contenedor principal del testimonial */
+.testimonial {
+  background-color: rgb(255, 162, 162); /* Se establece color de fondo rosa suave */
+  max-width: 60vw; /* Se configura ancho máximo del 60% del viewport */
+  min-height: 40vh; /* Se establece altura mínima del 40% del viewport */
+  display: flex; /* Se activa flexbox */
+  flex-direction: column; /* Se configura dirección vertical */
+  margin: 20px auto; /* Se centra horizontalmente con margen vertical de 20px */
+  border-radius: 20px; /* Se agregan esquinas redondeadas pronunciadas */
+  padding: 20px; /* Se establece padding interno de 20px en todos los lados */
+  gap: 20px; /* Se agrega separación de 20px entre elementos hijos */
+}
+
+/* Se estiliza el título del testimonial */
+.testimonial__title {
+  text-align: center; /* Se centra el texto horizontalmente */
+}
+
+/* Se configura el contenedor del contenido principal */
+.testimonial__content {
+  display: flex; /* Se activa flexbox */
+  align-items: center; /* Se alinea verticalmente al centro */
+  gap: 20px; /* Se agrega separación de 20px entre avatar y texto */
+}
+
+/* Se estiliza la imagen del avatar */
+.testimonial__avatar img {
+  width: 150px; /* Se establece ancho fijo de 150px */
+  height: 150px; /* Se configura altura fija de 150px */
+  border: 2px solid black; /* Se agrega borde negro de 2px */
+  border-radius: 50%; /* Se crea forma circular con border-radius completo */
+  object-fit: cover; /* Se ajusta la imagen para cubrir el área sin distorsión */
+}
+
+/* Se configuran los párrafos del texto del testimonial */
+.testimonial__text p {
+  margin-bottom: 10px; /* Se agrega margen inferior de 10px a cada párrafo */
+}
+
+/* Se estiliza específicamente la calificación */
+.testimonial__rating {
+  font-weight: bold; /* Se aplica peso de fuente en negrita */
+}
